@@ -1,0 +1,6 @@
+[submodule "client"]
+	path = client
+	url = https://github.com/Basharkatrib/phone_client.git
+[submodule "test"]
+	path = test
+	url = https://github.com/Basharkatrib/phone_server.git
